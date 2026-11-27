@@ -1,0 +1,7 @@
+newmtl kelas_z
+Kd 1 1 1
+Ke 1 1 1
+d 1
+map_Kd sleeping_z.png
+map_d sleeping_z.png
+

@@ -1,0 +1,10 @@
+newmtl lemari
+Kd 0.22745 0.16471 0.1098
+Ke 0 0 0
+d 1
+
+newmtl lemari_dalam
+Kd 0.13 0.09 0.06
+Ke 0 0 0
+d 1
+

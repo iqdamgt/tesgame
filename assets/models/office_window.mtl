@@ -1,0 +1,15 @@
+newmtl kantor_bingkai_jendela
+Kd 0.10196 0.07059 0.03137
+Ke 0 0 0
+d 1
+
+newmtl kantor_langit_malam
+Kd 0.12549 0.20784 0.43137
+Ke 0.12549 0.20784 0.43137
+d 1
+
+newmtl kantor_bulan
+Kd 0.89412 0.92549 1
+Ke 0.89412 0.92549 1
+d 1
+

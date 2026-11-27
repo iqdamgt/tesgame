@@ -1,0 +1,44 @@
+newmtl meja_atas
+Kd 0.9098 0.86275 0.6902
+Ke 0 0 0
+d 1
+
+newmtl meja_sisi
+Kd 0.78824 0.64314 0.41569
+Ke 0 0 0
+d 1
+
+newmtl meja_list
+Kd 0.7098 0.44314 0.18039
+Ke 0 0 0
+d 1
+
+newmtl meja_kaki
+Kd 0.81176 0.69804 0.47843
+Ke 0 0 0
+d 1
+
+newmtl monitor
+Kd 0.01961 0.01961 0.01961
+Ke 0 0 0
+d 1
+
+newmtl penyangga
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl keyboard
+Kd 0.13333 0.13333 0.13333
+Ke 0 0 0
+d 1
+
+newmtl casing_pc
+Kd 0.10196 0.10196 0.10196
+Ke 0 0 0
+d 1
+
+newmtl mouse
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1

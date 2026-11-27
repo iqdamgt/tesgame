@@ -1,0 +1,10 @@
+newmtl kelas_kayu_jendela
+Kd 0.35294 0.25098 0.15686
+Ke 0 0 0
+d 1
+
+newmtl kelas_cahaya_jendela
+Kd 0.96471 0.6902 0.4
+Ke 0.96471 0.6902 0.4
+d 1
+

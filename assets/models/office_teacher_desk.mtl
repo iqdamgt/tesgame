@@ -1,0 +1,30 @@
+newmtl kantor_meja
+Kd 0.2902 0.2 0.12549
+Ke 0 0 0
+d 1
+
+newmtl kantor_meja_sisi
+Kd 0.22745 0.15686 0.07843
+Ke 0 0 0
+d 1
+
+newmtl kantor_kursi
+Kd 0.1098 0.1098 0.13333
+Ke 0 0 0
+d 1
+
+newmtl kantor_kursi_besi
+Kd 0.33333 0.35294 0.38431
+Ke 0 0 0
+d 1
+
+newmtl kantor_laptop
+Kd 0.16471 0.17647 0.2
+Ke 0 0 0
+d 1
+
+newmtl kantor_layar_laptop
+Kd 0.22745 0.41569 0.78431
+Ke 0.22745 0.41569 0.78431
+d 1
+

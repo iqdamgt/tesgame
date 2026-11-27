@@ -1,0 +1,10 @@
+newmtl cahaya_lantai
+Kd 1 0.6902 0.37647
+Ke 1 0.6902 0.37647
+d 0.24
+
+newmtl cahaya_kerucut
+Kd 1 0.78431 0.50196
+Ke 1 0.78431 0.50196
+d 0.07
+

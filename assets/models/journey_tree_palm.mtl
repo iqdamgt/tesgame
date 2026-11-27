@@ -1,0 +1,30 @@
+newmtl palem_batang_1
+Kd 0.34 0.22333 0.12333
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl palem_daun_1
+Kd 0.27 0.27 0.12
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl palem_batang_2
+Kd 0.3 0.27 0.12
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl palem_batang_3
+Kd 0.4 0.26667 0.14667
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl palem_daun_2
+Kd 0.17218 0.40586 0.13836
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl palem_daun_3
+Kd 0.19078 0.4497 0.15331
+Ke 0.0196 0.0471 0.0235
+d 1
+

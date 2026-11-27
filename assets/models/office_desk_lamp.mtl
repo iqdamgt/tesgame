@@ -1,0 +1,15 @@
+newmtl kantor_lampu_kayu
+Kd 0.72157 0.43922 0.18431
+Ke 0.16471 0.07059 0.01569
+d 1
+
+newmtl kantor_lampu_kuningan
+Kd 0.9098 0.83922 0.35294
+Ke 0.41569 0.35294 0.06275
+d 1
+
+newmtl kantor_lampu_kap
+Kd 0.95294 0.86275 0.54118
+Ke 0.60392 0.47843 0.15686
+d 1
+

@@ -1,0 +1,15 @@
+newmtl kelas_pintu
+Kd 0.2902 0.2 0.12549
+Ke 0 0 0
+d 1
+
+newmtl kelas_kuningan
+Kd 0.78431 0.63529 0.2902
+Ke 0 0 0
+d 1
+
+newmtl kelas_lubang_gelap
+Kd 0 0 0
+Ke 0 0 0
+d 1
+

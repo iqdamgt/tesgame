@@ -1,0 +1,73 @@
+newmtl semak_daun_1
+Kd 0.13083 0.31952 0.11133
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl semak_daun_2
+Kd 0.18963 0.41523 0.14141
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl semak_daun_3
+Kd 0.24585 0.50878 0.17102
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl semak_daun_4
+Kd 0.33291 0.64127 0.2172
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl polos_2c3252
+Kd 1 1 1
+Ke 0.03922 0.04706 0.07843
+d 1
+map_Kd texture_plain_2c3252.png
+
+newmtl genteng_tanah
+Kd 1 1 1
+Ke 0.10196 0.03922 0.01569
+d 1
+map_Kd texture_clay_roof_tile.png
+
+newmtl papan_2c3252
+Kd 1 1 1
+Ke 0.03922 0.04706 0.07843
+d 1
+map_Kd texture_plank_2c3252.png
+
+newmtl warna_d8b030_e1a1206
+Kd 0.84706 0.6902 0.18824
+Ke 0.10196 0.07059 0.02353
+d 1
+
+newmtl terang_ffe29a
+Kd 1 0.88627 0.60392
+Ke 1 0.88627 0.60392
+d 1
+
+newmtl warna_d8d4c8_e16150f
+Kd 0.84706 0.83137 0.78431
+Ke 0.08627 0.08235 0.05882
+d 1
+
+newmtl warna_e8c43a_e302808
+Kd 0.9098 0.76863 0.22745
+Ke 0.18824 0.15686 0.03137
+d 1
+
+newmtl warna_c8a24a_e201808
+Kd 0.78431 0.63529 0.2902
+Ke 0.12549 0.09412 0.03137
+d 1
+
+newmtl warna_f0ece4_e22221e
+Kd 0.94118 0.92549 0.89412
+Ke 0.13333 0.13333 0.11765
+d 1
+
+newmtl warna_8c8d94_e101014
+Kd 0.54902 0.55294 0.58039
+Ke 0.06275 0.06275 0.07843
+d 1
+

@@ -1,0 +1,191 @@
+newmtl lantai
+Kd 0.52549 0.57255 0.65098
+Ke 0 0 0
+d 1
+
+newmtl plafon
+Kd 0.85882 0.85882 0.85882
+Ke 0 0 0
+d 1
+
+newmtl dinding_biru
+Kd 0.38039 0.63529 0.67059
+Ke 0 0 0
+d 1
+
+newmtl dinding_kuning
+Kd 0.70196 0.63922 0.24314
+Ke 0 0 0
+d 1
+
+newmtl meja_atas
+Kd 0.9098 0.86275 0.6902
+Ke 0 0 0
+d 1
+
+newmtl meja_sisi
+Kd 0.78824 0.64314 0.41569
+Ke 0 0 0
+d 1
+
+newmtl meja_list
+Kd 0.7098 0.44314 0.18039
+Ke 0 0 0
+d 1
+
+newmtl meja_kaki
+Kd 0.81176 0.69804 0.47843
+Ke 0 0 0
+d 1
+
+newmtl oranye
+Kd 0.78824 0.47059 0.18431
+Ke 0 0 0
+d 1
+
+newmtl oranye_gelap
+Kd 0.65882 0.37255 0.12549
+Ke 0 0 0
+d 1
+
+newmtl kayu
+Kd 0.82353 0.64314 0.36078
+Ke 0 0 0
+d 1
+
+newmtl besi
+Kd 0.53333 0.55686 0.57255
+Ke 0 0 0
+d 1
+
+newmtl kursi_krem
+Kd 0.92549 0.9098 0.86275
+Ke 0 0 0
+d 1
+
+newmtl monitor
+Kd 0.01961 0.01961 0.01961
+Ke 0 0 0
+d 1
+
+newmtl penyangga
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl keyboard
+Kd 0.13333 0.13333 0.13333
+Ke 0 0 0
+d 1
+
+newmtl casing_pc
+Kd 0.10196 0.10196 0.10196
+Ke 0 0 0
+d 1
+
+newmtl mouse
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl meja_guru
+Kd 0.2902 0.2 0.12549
+Ke 0 0 0
+d 1
+
+newmtl papan_bingkai
+Kd 0.72 0.73 0.74
+Ke 0 0 0
+d 1
+
+newmtl papan_tulis
+Kd 0.84706 0.86275 0.84706
+Ke 0 0 0
+d 1
+
+newmtl pintu_bingkai
+Kd 0.3098 0.10196 0.10196
+Ke 0 0 0
+d 1
+
+newmtl pintu_daun
+Kd 0.56078 0.20392 0.20392
+Ke 0 0 0
+d 1
+
+newmtl pintu_panel
+Kd 0.63137 0.25882 0.25882
+Ke 0 0 0
+d 1
+
+newmtl pintu_gagang
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl kuningan
+Kd 0.78431 0.63529 0.2902
+Ke 0 0 0
+d 1
+
+newmtl ac
+Kd 0.90196 0.90196 0.90196
+Ke 0 0 0
+d 1
+
+newmtl ac_bawah
+Kd 0.2 0.2 0.2
+Ke 0 0 0
+d 1
+
+newmtl kaca
+Kd 0.90196 0.94902 1
+Ke 0.01569 0.03137 0.04706
+d 0.17
+
+newmtl jendela_latar
+Kd 0.02745 0.05098 0.09412
+Ke 0.02745 0.05098 0.09412
+d 1
+
+newmtl jendela_rangka
+Kd 0.30196 0.23529 0.05882
+Ke 0 0 0
+d 1
+
+newmtl jalusi
+Kd 0.65882 0.5451 0.32157
+Ke 0.10196 0.07843 0.03137
+d 1
+
+newmtl gerbang
+Kd 1 1 1
+Ke 0.0549 0.01569 0.01569
+d 1
+map_Kd folding_gate.png
+
+newmtl gerbang_bingkai
+Kd 0.01961 0.01961 0.01961
+Ke 0 0 0
+d 1
+
+newmtl lemari
+Kd 0.22745 0.16471 0.1098
+Ke 0 0 0
+d 1
+
+newmtl lemari_pintu
+Kd 0.2902 0.21176 0.14118
+Ke 0 0 0
+d 1
+
+newmtl lemari_gagang
+Kd 0.6 0.6 0.6
+Ke 0 0 0
+d 1
+
+newmtl lampu_plafon
+Kd 0.16471 0.16471 0.22745
+Ke 0.16471 0.16471 0.22745
+d 1
+

@@ -1,0 +1,36 @@
+newmtl luky_badan
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd body_full.png
+
+newmtl luky_kepala
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd head_full.png
+
+newmtl luky_lengan_kanan
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd right-arm_full.png
+
+newmtl luky_lengan_kiri
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd left-arm_full.png
+
+newmtl luky_kaki_kiri
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd left-leg_full.png
+
+newmtl luky_kaki_kanan
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd right-leg_full.png
+

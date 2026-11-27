@@ -1,0 +1,10 @@
+newmtl kelas_kertas
+Kd 0.94118 0.92549 0.84706
+Ke 0 0 0
+d 1
+
+newmtl kelas_pensil
+Kd 0.84706 0.75294 0.25098
+Ke 0 0 0
+d 1
+

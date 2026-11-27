@@ -1,0 +1,10 @@
+newmtl lemari_dalam_hitam
+Kd 0 0 0
+Ke 0 0 0
+d 1
+
+newmtl lemari_pintu_dalam
+Kd 0.14118 0.09412 0.0549
+Ke 0 0 0
+d 1
+

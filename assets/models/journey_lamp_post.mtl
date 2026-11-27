@@ -1,0 +1,10 @@
+newmtl tiang_besi
+Kd 0.2902 0.30588 0.33725
+Ke 0.04706 0.05098 0.06275
+d 1
+
+newmtl bohlam_kuning
+Kd 1 0.90196 0.65882
+Ke 1 0.90196 0.65882
+d 1
+

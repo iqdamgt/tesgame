@@ -1,0 +1,34 @@
+newmtl pintu_daun
+Kd 0.56078 0.20392 0.20392
+Ke 0 0 0
+d 1
+
+newmtl pintu_panel
+Kd 0.63137 0.25882 0.25882
+Ke 0 0 0
+d 1
+
+newmtl pintu_gagang
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl kuningan
+Kd 0.78431 0.63529 0.2902
+Ke 0 0 0
+d 1
+
+newmtl pintu_bingkai
+Kd 0.3098 0.10196 0.10196
+Ke 0 0 0
+d 1
+
+newmtl jendela_latar
+Kd 0.02745 0.05098 0.09412
+Ke 0.02745 0.05098 0.09412
+d 1
+
+newmtl jalusi
+Kd 0.65882 0.5451 0.32157
+Ke 0.10196 0.07843 0.03137
+d 1

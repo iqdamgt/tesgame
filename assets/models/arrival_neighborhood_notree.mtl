@@ -1,0 +1,80 @@
+
+newmtl semak_daun_1
+Kd 0.13083 0.31952 0.11133
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl semak_daun_2
+Kd 0.18963 0.41523 0.14141
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl semak_daun_3
+Kd 0.24585 0.50878 0.17102
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl semak_daun_4
+Kd 0.33291 0.64127 0.2172
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl warna_1a2e1e_e060c07
+Kd 0.10196 0.18039 0.11765
+Ke 0.02353 0.04706 0.02745
+d 1
+
+newmtl warna_25272c
+Kd 0.1451 0.15294 0.17255
+Ke 0 0 0
+d 1
+
+newmtl warna_74777e
+Kd 0.4549 0.46667 0.49412
+Ke 0 0 0
+d 1
+
+newmtl warna_8e9197
+Kd 0.55686 0.56863 0.59216
+Ke 0 0 0
+d 1
+
+newmtl terang_d8d8c0
+Kd 0.84706 0.84706 0.75294
+Ke 0.84706 0.84706 0.75294
+d 1
+
+newmtl warna_6f7278
+Kd 0.43529 0.44706 0.47059
+Ke 0 0 0
+d 1
+
+newmtl warna_777a80
+Kd 0.46667 0.47843 0.50196
+Ke 0 0 0
+d 1
+
+newmtl warna_8c8d94_e101014
+Kd 0.54902 0.55294 0.58039
+Ke 0.06275 0.06275 0.07843
+d 1
+
+newmtl warna_5a3820
+Kd 0.35294 0.21961 0.12549
+Ke 0 0 0
+d 1
+
+newmtl warna_2a3a6a
+Kd 0.16471 0.22745 0.41569
+Ke 0 0 0
+d 1
+
+newmtl warna_4a4e56
+Kd 0.2902 0.30588 0.33725
+Ke 0 0 0
+d 1
+
+newmtl terang_ffe6a8
+Kd 1 0.90196 0.65882
+Ke 1 0.90196 0.65882
+d 1

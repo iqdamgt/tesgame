@@ -1,0 +1,40 @@
+newmtl pohon_lebar_daun_1
+Kd 0.10505 0.3006 0.1088
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl pohon_lebar_daun_2
+Kd 0.12908 0.34407 0.12194
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl pohon_lebar_batang_1
+Kd 0.395 0.25 0.13
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl pohon_lebar_daun_3
+Kd 0.15218 0.3835 0.13348
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl pohon_lebar_daun_4
+Kd 0.17727 0.42939 0.14668
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl pohon_lebar_daun_5
+Kd 0.2075 0.47513 0.15983
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl pohon_lebar_daun_6
+Kd 0.2365 0.527 0.17542
+Ke 0.0196 0.0471 0.0235
+d 1
+
+newmtl pohon_lebar_daun_7
+Kd 0.28406 0.61437 0.20205
+Ke 0.0196 0.0471 0.0235
+d 1
+

@@ -1,0 +1,45 @@
+newmtl ponsel_rangka
+Kd 0.17 0.19 0.25
+Ke 0 0 0
+d 1
+
+newmtl ponsel_layar
+Kd 0.04 0.06 0.11
+Ke 0.02 0.035 0.07
+d 1
+
+newmtl ponsel_kaca_belakang
+Kd 0.2 0.23 0.31
+Ke 0 0 0
+d 1
+
+newmtl ponsel_plato
+Kd 0.16 0.19 0.27
+Ke 0 0 0
+d 1
+
+newmtl ponsel_cincin
+Kd 0.34 0.37 0.46
+Ke 0 0 0
+d 1
+
+newmtl ponsel_lensa
+Kd 0.02 0.02 0.03
+Ke 0 0 0
+d 1
+
+newmtl ponsel_lensa_inti
+Kd 0.06 0.08 0.16
+Ke 0 0 0
+d 1
+
+newmtl ponsel_kilat
+Kd 0.85 0.85 0.78
+Ke 0.3 0.3 0.26
+d 1
+
+newmtl ponsel_tombol
+Kd 0.22 0.25 0.33
+Ke 0 0 0
+d 1
+

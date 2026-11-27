@@ -1,0 +1,25 @@
+newmtl bintang_putih
+Kd 0 0 0
+Ke 1 1 1
+d 1
+
+newmtl bintang_redup
+Kd 0 0 0
+Ke 0.55 0.6 0.72
+d 1
+
+newmtl bintang_terang_putih
+Kd 0 0 0
+Ke 1 1 1
+d 1
+
+newmtl bintang_terang_kuning
+Kd 0 0 0
+Ke 1 0.92 0.62
+d 1
+
+newmtl bintang_terang_biru
+Kd 0 0 0
+Ke 0.68 0.8 1
+d 1
+

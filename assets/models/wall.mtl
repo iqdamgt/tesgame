@@ -1,0 +1,9 @@
+newmtl dinding_biru
+Kd 0.38039 0.63529 0.67059
+Ke 0 0 0
+d 1
+
+newmtl dinding_kuning
+Kd 0.70196 0.63922 0.24314
+Ke 0 0 0
+d 1

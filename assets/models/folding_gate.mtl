@@ -1,0 +1,10 @@
+newmtl gerbang
+Kd 1 1 1
+Ke 0.0549 0.01569 0.01569
+d 1
+map_Kd folding_gate.png
+
+newmtl gerbang_bingkai
+Kd 0.01961 0.01961 0.01961
+Ke 0 0 0
+d 1

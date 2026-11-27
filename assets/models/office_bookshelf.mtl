@@ -1,0 +1,35 @@
+newmtl kantor_rak
+Kd 0.22745 0.14902 0.08627
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_1
+Kd 0.54118 0.16471 0.16471
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_2
+Kd 0.16471 0.2902 0.54118
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_3
+Kd 0.16471 0.41569 0.22745
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_4
+Kd 0.72157 0.58824 0.22745
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_5
+Kd 0.35294 0.16471 0.41569
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_6
+Kd 0.22745 0.22745 0.22745
+Ke 0 0 0
+d 1
+

@@ -1,0 +1,9 @@
+newmtl ac
+Kd 0.90196 0.90196 0.90196
+Ke 0 0 0
+d 1
+
+newmtl ac_bawah
+Kd 0.2 0.2 0.2
+Ke 0 0 0
+d 1

@@ -1,0 +1,9 @@
+newmtl lantai
+Kd 0.52549 0.57255 0.65098
+Ke 0 0 0
+d 1
+
+newmtl plafon
+Kd 0.85882 0.85882 0.85882
+Ke 0 0 0
+d 1

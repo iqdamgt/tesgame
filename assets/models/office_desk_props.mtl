@@ -1,0 +1,25 @@
+newmtl kantor_kertas_a
+Kd 0.84706 0.83137 0.76863
+Ke 0 0 0
+d 1
+
+newmtl kantor_kertas_b
+Kd 0.9098 0.89412 0.83137
+Ke 0 0 0
+d 1
+
+newmtl kantor_gelas_merah
+Kd 0.54118 0.16471 0.16471
+Ke 0 0 0
+d 1
+
+newmtl kantor_map_biru
+Kd 0.16471 0.2902 0.54118
+Ke 0 0 0
+d 1
+
+newmtl kantor_penggaris
+Kd 0.72157 0.58824 0.22745
+Ke 0 0 0
+d 1
+

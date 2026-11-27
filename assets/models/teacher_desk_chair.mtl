@@ -1,0 +1,39 @@
+newmtl meja_guru
+Kd 0.2902 0.2 0.12549
+Ke 0 0 0
+d 1
+
+newmtl monitor
+Kd 0.01961 0.01961 0.01961
+Ke 0 0 0
+d 1
+
+newmtl penyangga
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl keyboard
+Kd 0.13333 0.13333 0.13333
+Ke 0 0 0
+d 1
+
+newmtl casing_pc
+Kd 0.10196 0.10196 0.10196
+Ke 0 0 0
+d 1
+
+newmtl mouse
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl kayu
+Kd 0.82353 0.64314 0.36078
+Ke 0 0 0
+d 1
+
+newmtl besi
+Kd 0.53333 0.55686 0.57255
+Ke 0 0 0
+d 1

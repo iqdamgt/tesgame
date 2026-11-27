@@ -1,0 +1,9 @@
+newmtl oranye
+Kd 0.78824 0.47059 0.18431
+Ke 0 0 0
+d 1
+
+newmtl kursi_krem
+Kd 0.92549 0.9098 0.86275
+Ke 0 0 0
+d 1

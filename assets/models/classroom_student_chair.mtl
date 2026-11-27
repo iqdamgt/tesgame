@@ -1,0 +1,19 @@
+newmtl kelas_kursi_siswa
+Kd 0.54118 0.41569 0.25098
+Ke 0.04706 0.03137 0.01569
+d 1
+
+newmtl kelas_rangka
+Kd 0.35294 0.35294 0.38431
+Ke 0.03137 0.03137 0.03922
+d 1
+
+newmtl kayu
+Kd 0.82353 0.64314 0.36078
+Ke 0 0 0
+d 1
+
+newmtl besi
+Kd 0.53333 0.55686 0.57255
+Ke 0 0 0
+d 1

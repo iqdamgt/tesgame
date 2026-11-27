@@ -1,0 +1,34 @@
+newmtl oranye
+Kd 0.78824 0.47059 0.18431
+Ke 0 0 0
+d 1
+
+newmtl oranye_gelap
+Kd 0.65882 0.37255 0.12549
+Ke 0 0 0
+d 1
+
+newmtl monitor
+Kd 0.01961 0.01961 0.01961
+Ke 0 0 0
+d 1
+
+newmtl penyangga
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1
+
+newmtl keyboard
+Kd 0.13333 0.13333 0.13333
+Ke 0 0 0
+d 1
+
+newmtl casing_pc
+Kd 0.10196 0.10196 0.10196
+Ke 0 0 0
+d 1
+
+newmtl mouse
+Kd 0.06667 0.06667 0.06667
+Ke 0 0 0
+d 1

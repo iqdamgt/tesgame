@@ -1,0 +1,164 @@
+newmtl kantor_lantai
+Kd 0.16863 0.12549 0.09412
+Ke 0 0 0
+d 1
+
+newmtl kantor_plafon
+Kd 0.07843 0.06275 0.0549
+Ke 0 0 0
+d 1
+
+newmtl kantor_dinding_belakang
+Kd 0.22745 0.18824 0.18824
+Ke 0 0 0
+d 1
+
+newmtl kantor_dinding_samping
+Kd 0.20392 0.16471 0.16471
+Ke 0 0 0
+d 1
+
+newmtl kantor_bingkai_jendela
+Kd 0.10196 0.07059 0.03137
+Ke 0 0 0
+d 1
+
+newmtl kantor_langit_malam
+Kd 0.12549 0.20784 0.43137
+Ke 0.12549 0.20784 0.43137
+d 1
+
+newmtl kantor_bulan
+Kd 0.89412 0.92549 1
+Ke 0.89412 0.92549 1
+d 1
+
+newmtl kantor_rak
+Kd 0.36 0.21 0.11
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_1
+Kd 0.8 0.24 0.24
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_2
+Kd 0.16 0.55 0.55
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_3
+Kd 0.14 0.4 0.42
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_4
+Kd 0.9 0.68 0.24
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_5
+Kd 0.82 0.76 0.6
+Ke 0 0 0
+d 1
+
+newmtl kantor_buku_6
+Kd 0.86 0.86 0.84
+Ke 0 0 0
+d 1
+
+newmtl kantor_meja
+Kd 0.2902 0.2 0.12549
+Ke 0 0 0
+d 1
+
+newmtl kantor_meja_sisi
+Kd 0.22745 0.15686 0.07843
+Ke 0 0 0
+d 1
+
+newmtl kantor_kursi
+Kd 0.1098 0.1098 0.13333
+Ke 0 0 0
+d 1
+
+newmtl kantor_kursi_besi
+Kd 0.33333 0.35294 0.38431
+Ke 0 0 0
+d 1
+
+newmtl kantor_laptop
+Kd 0.062 0.064 0.072
+Ke 0 0 0
+d 1
+
+newmtl kantor_layar_laptop
+Kd 0.227 0.416 0.784
+Ke 0.18 0.33 0.62
+d 1
+
+newmtl kantor_kertas_a
+Kd 0.84706 0.83137 0.76863
+Ke 0 0 0
+d 1
+
+newmtl kantor_kertas_b
+Kd 0.9098 0.89412 0.83137
+Ke 0 0 0
+d 1
+
+newmtl kantor_gelas_merah
+Kd 0.54118 0.16471 0.16471
+Ke 0 0 0
+d 1
+
+newmtl kantor_map_biru
+Kd 0.16471 0.2902 0.54118
+Ke 0 0 0
+d 1
+
+newmtl kantor_penggaris
+Kd 0.72157 0.58824 0.22745
+Ke 0 0 0
+d 1
+
+newmtl kantor_lampu_kayu
+Kd 0.72157 0.43922 0.18431
+Ke 0.16471 0.07059 0.01569
+d 1
+
+newmtl kantor_lampu_kuningan
+Kd 0.9098 0.83922 0.35294
+Ke 0.41569 0.35294 0.06275
+d 1
+
+newmtl kantor_lampu_kap
+Kd 0.95294 0.86275 0.54118
+Ke 0.60392 0.47843 0.15686
+d 1
+
+newmtl kantor_laptop_lid
+Kd 0.045 0.047 0.053
+Ke 0 0 0
+d 1
+
+newmtl kantor_laptop_keys
+Kd 0.022 0.022 0.027
+Ke 0 0 0
+d 1
+
+newmtl kantor_laptop_pad
+Kd 0.095 0.097 0.108
+Ke 0 0 0
+d 1
+
+newmtl kantor_rak_dalam
+Kd 0.11 0.055 0.035
+Ke 0 0 0
+d 1
+
+newmtl kantor_rak_gagang
+Kd 0.88 0.68 0.22
+Ke 0.16 0.11 0.02
+d 1

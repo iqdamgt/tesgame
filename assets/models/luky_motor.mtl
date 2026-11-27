@@ -1,0 +1,81 @@
+newmtl mat_1
+Kd 0.76863 0.08627 0.1098
+Ke 0.18824 0.01961 0.02353
+d 1
+
+newmtl mat_2
+Kd 0.84706 0.86275 0.87843
+Ke 0.18824 0.19608 0.21176
+d 1
+
+newmtl mat_3
+Kd 0.08627 0.08627 0.10196
+Ke 0.01961 0.01961 0.02353
+d 1
+
+newmtl mat_4
+Kd 0.16471 0.16471 0.18824
+Ke 0.03137 0.03137 0.03922
+d 1
+
+newmtl mat_5
+Kd 1 0.16471 0.16471
+Ke 0.50196 0.06275 0.06275
+d 1
+
+newmtl mat_6
+Kd 1 0.94902 0.78431
+Ke 0 0 0
+d 1
+
+newmtl mat_7
+Kd 0.74902 0.81569 0.90196
+Ke 0.12549 0.14118 0.16471
+d 1
+
+newmtl mat_8
+Kd 0.74902 0.81569 0.90196
+Ke 0.12549 0.14118 0.16471
+d 1
+
+newmtl mat_9
+Kd 0.04706 0.04706 0.0549
+Ke 0 0 0
+d 1
+
+newmtl luky_badan
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd body_full.png
+
+newmtl luky_kepala
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd head_full.png
+
+newmtl luky_lengan_kanan
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd right-arm_full.png
+
+newmtl luky_lengan_kiri
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd left-arm_full.png
+
+newmtl luky_kaki_kiri
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd left-leg_full.png
+
+newmtl luky_kaki_kanan
+Kd 1 1 1
+Ke 0.109804 0.109804 0.109804
+d 1
+map_Kd right-leg_full.png
+

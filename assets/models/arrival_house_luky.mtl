@@ -1,0 +1,129 @@
+newmtl siding_6e5a35
+Kd 1 1 1
+Ke 0.08235 0.07059 0.03922
+d 1
+map_Kd texture_siding_6e5a35.png
+
+newmtl genteng_sirap_824c46
+Kd 1 1 1
+Ke 0.06275 0.03137 0.02745
+d 1
+map_Kd texture_shingle_roof_824c46.png
+
+newmtl warna_6b3a18_e140a04
+Kd 0.41961 0.22745 0.09412
+Ke 0.07843 0.03922 0.01569
+d 1
+
+newmtl warna_d98a1f_e1a1206
+Kd 0.85098 0.54118 0.12157
+Ke 0.10196 0.07059 0.02353
+d 1
+
+newmtl terang_ffd890
+Kd 1 0.84706 0.56471
+Ke 1 0.84706 0.56471
+d 1
+
+newmtl warna_d8d4c8_e16150f
+Kd 0.84706 0.83137 0.78431
+Ke 0.08627 0.08235 0.05882
+d 1
+
+newmtl warna_e08a1c_e1a1206
+Kd 0.87843 0.54118 0.1098
+Ke 0.10196 0.07059 0.02353
+d 1
+
+newmtl warna_c9a21e_e1c1604
+Kd 0.78824 0.63529 0.11765
+Ke 0.1098 0.08627 0.01569
+d 1
+
+newmtl bata
+Kd 1 1 1
+Ke 0.16471 0.04706 0.03137
+d 1
+map_Kd texture_brick.png
+
+newmtl warna_6a645a_e0e0e0c
+Kd 0.41569 0.39216 0.35294
+Ke 0.0549 0.0549 0.04706
+d 1
+
+newmtl warna_d4d8dc_e1a1c1e
+Kd 0.83137 0.84706 0.86275
+Ke 0.10196 0.1098 0.11765
+d 1
+
+newmtl warna_6a6e74_e08090a
+Kd 0.41569 0.43137 0.4549
+Ke 0.03137 0.03529 0.03922
+d 1
+
+newmtl warna_f0ead8_e1c1b16
+Kd 0.94118 0.91765 0.84706
+Ke 0.1098 0.10588 0.08627
+d 1
+
+newmtl warna_e8981c_e2a1804
+Kd 0.9098 0.59608 0.1098
+Ke 0.16471 0.09412 0.01569
+d 1
+
+newmtl warna_a8a8a0_e0c0c0a
+Kd 0.65882 0.65882 0.62745
+Ke 0.04706 0.04706 0.03922
+d 1
+
+newmtl warna_f2ecdc_e201f1a
+Kd 0.94902 0.92549 0.86275
+Ke 0.12549 0.12157 0.10196
+d 1
+
+newmtl terang_ffe0a0
+Kd 1 0.87843 0.62745
+Ke 1 0.87843 0.62745
+d 1
+
+newmtl warna_222222
+Kd 0.13333 0.13333 0.13333
+Ke 0 0 0
+d 1
+
+newmtl warna_24180e_e0c0804
+Kd 0.14118 0.09412 0.0549
+Ke 0.04706 0.03137 0.01569
+d 1
+
+newmtl warna_1a110a_e080503
+Kd 0.10196 0.06667 0.03922
+Ke 0.03137 0.01961 0.01176
+d 1
+
+newmtl warna_4a3a2a_e14100a
+Kd 0.2902 0.22745 0.16471
+Ke 0.07843 0.06275 0.03922
+d 1
+
+newmtl kisi
+Kd 1 1 1
+Ke 0.1098 0.1098 0.12549
+d 1
+map_Kd texture_grille.png
+
+newmtl warna_332e24_e0a0908
+Kd 0.2 0.18039 0.14118
+Ke 0.03922 0.03529 0.03137
+d 1
+
+newmtl warna_2a261d_e080706
+Kd 0.16471 0.14902 0.11373
+Ke 0.03137 0.02745 0.02353
+d 1
+
+newmtl warna_c8a24a_e201808
+Kd 0.78431 0.63529 0.2902
+Ke 0.12549 0.09412 0.03137
+d 1
+

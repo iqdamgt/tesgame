@@ -1,0 +1,20 @@
+newmtl kantor_lantai
+Kd 0.16863 0.12549 0.09412
+Ke 0 0 0
+d 1
+
+newmtl kantor_plafon
+Kd 0.07843 0.06275 0.0549
+Ke 0 0 0
+d 1
+
+newmtl kantor_dinding_belakang
+Kd 0.22745 0.18824 0.18824
+Ke 0 0 0
+d 1
+
+newmtl kantor_dinding_samping
+Kd 0.20392 0.16471 0.16471
+Ke 0 0 0
+d 1
+
